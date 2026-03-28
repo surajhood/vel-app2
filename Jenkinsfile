@@ -11,7 +11,7 @@ pipeline {
 				stage ("one"){
 				
 					steps {
-							echo " This is master branch"
+							echo " This is 23q1 branch"
 					
 					}
 				
